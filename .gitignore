@@ -1,0 +1,15 @@
+
+
+#Arquivos de sistemas do linux
+.DS_Store
+Thumbs.db
+
+#Arquivos temporários do Vim 
+*.swp
+*~
+
+#Arquivos de log ou dumps
+*.log
+*.dump
+
+
