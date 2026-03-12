@@ -1,0 +1,21 @@
+
+CREATE TABLE marcas (
+	id SERIAL PRIMARY KEY,
+	nome VARCHAR(50) NOT NULL UNIQUE
+);
+
+CREATE TABLE carros ( 
+	id SERIAL PRIMARY KEY,
+	marca_id INT REFERENCES MARCA(id),
+	modelo VARCHAR(100) NOT NULL,
+	ano INT NOT NULL,
+	preco DECIMAL(10,2) NOT NULL, 
+	disponivel BOOLEAN DEFAULT TRUE
+);
+
+
+
+
+
+
+
